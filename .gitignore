@@ -1,0 +1,4 @@
+node_modules/
+profile/data/
+profile/manifest.json
+profile-preview.html

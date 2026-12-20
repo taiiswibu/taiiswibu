@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="96" viewBox="0 0 302 96" role="img" aria-labelledby="title"><title id="title">Portfolio</title><style>@font-face{font-family:Jet;src:url(data:font/woff2;base64,d09GMgABAAAAAAPwABAAAAAACBwAAAOWAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AZBEICoQcg0YLGAABNgIkAywEIAWEPgcgDAcblAbIngNuW0xdnksWGsLxdqr4kFclPh7+Wyv/vqqeyW5XmEgBsGVQcdHx+YTHf0WkSBiCn/b3/VnI9y3kuSvPgzBLhwQqNIfCpK8K5d///gFl+x8gFvbE5bSxBNcG76KMn+aoaE2QQUVtCyiDMRaF2yPp0oSytdQueSdkvLorgbaAJAshZFloaBUCtb76iqXLG1ngqIL/BYHaVItZTzyeOiHvtoA7YuvmBgpq/lewoVucOK00gSPCE1ZCwpZwU7p8dpV2xpQG6V7aCayRg2OXzCgHiVbIOXyg1YsBfAgbdef/vZD/2diBEC9++AKk4ekVAzWE0CKhq4yh0uXDum4r4OgFucnKQxiuu6YspOgIAhkpqnhCehep6YldEP6YAS4fzIR8jcpGoKOOMjbS0DMhOnX/r5Pm1qxgYEsWzBcIAtpyvA6ggO6o8Rzvoye6AtJChMIWxiu3a+1ae3Ru79/F1aVR7n/2GVz59FPnOmUb+yKufh4pS66j5H5RivremyAJpBID7nbJV7e79/nnVv7qynuT9F6AZjJfHAKHFKeCw873PuXKZ6VRlK1Xx8LUQ8HU7t72YIlycOqVUhy/dwXkB8HI9+DKu6LX75XK7FwpjXJl8maV08kj00XVtSWl1TVF0/Dt+hbekqK2+tptvB3hGrb7K/66Dts230+eYNuXtzD0TayJiatK+5mu5FMWyaEuMSS1oXdnZEvQDJ0tjmi6NBKjWZQtyUItRQiVz5SzQFEh7YHuOwUynKf3Cy3nNwoauRqTmCEIQqWVhQXlVeUS0K1obqiqWMWrq4LV983vFWXFCxiS7jDawsIxg4HDw9rAergKTXUHGNoVtoE0JjvBIYE0vVK8TOqQehT/6pjzL/DN08GK3P314d+fBZISL39DUwLBD3ennROKIuqwgqjSpQQgFAmL7dlcuBSSZ8rDjxAonmrxSvOY/bKE4p4sqla86w+rC319q0va+0SXzfVMVxnrkK6ht7XaptEG2wRtdfdWjvBEhyFp/U91VGMzwkzOok43ORM9JS41PS2dbvXUutE6yelZdGlCWBApNlPT6mEi14lDrVMXPcKCMtl4k00yabuLih1RxIaGMsdqtKLLixuVX5hfgWg3oPOL8FOZidQ/0NaOUF3Fk7tt1IkwUFNu7bZIj246ROciZuSRr9etXZdCE0xwmF43nR4KqfYjzNIuqDXtu8kEGQL2/2UiZL4Z/9+c7UMA) format('woff2');font-weight:400;unicode-range:U+50,U+66,U+69,U+6c,U+6f,U+72,U+74;}
+
+text{font-family:Jet,'JetBrains Mono',monospace;font-weight:400}
+.pop,.drop,.flip,.lit{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop 12s var(--delay,0s) infinite both}
+.fade{animation:fade 12s var(--delay,0s) infinite both}
+.drop{animation:drop 12s var(--delay,0s) infinite both}
+.flip{animation:flip 12s var(--delay,0s) infinite both}
+.lit{animation:lightup 12s var(--delay,0s) infinite both}
+.branch{stroke-dasharray:600;animation:branch 12s infinite both}
+@keyframes pop{0%,3%{opacity:0;transform:scale(.28)} 11%,88%{opacity:1;transform:scale(1)} 96%,100%{opacity:0;transform:scale(.28)}}
+@keyframes fade{0%,4%{opacity:0}12%,89%{opacity:1}96%,100%{opacity:0}}
+@keyframes drop{0%,4%{opacity:0;transform:translateY(-28px)}12%,88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0}}
+@keyframes flip{0%,4%{opacity:0;transform:scaleX(.05)}12%,88%{opacity:1;transform:scaleX(1)}96%,100%{opacity:0;transform:scaleX(.05)}}
+@keyframes lightup{0%,3%{opacity:0;transform:scale(.3)}12%{opacity:1;transform:scale(1);filter:brightness(1)}18%{filter:brightness(1.7)}26%,88%{opacity:1;transform:scale(1);filter:brightness(1)}96%,100%{opacity:0;transform:scale(.3)}}
+@keyframes branch{0%,4%{stroke-dashoffset:600;opacity:0}24%,88%{stroke-dashoffset:0;opacity:1}96%,100%{opacity:0;stroke-dashoffset:600}}
+@media(prefers-reduced-motion:reduce){.pop,.fade,.drop,.flip,.lit,.branch{animation:none!important;opacity:1!important;transform:none!important;filter:none!important;stroke-dashoffset:0!important}}
+</style><rect x="1" y="1" width="300" height="94" rx="16" fill="#07162A" stroke="#203753" stroke-width="2"/><g class="flip" style="--delay:0s"><rect x="17" y="17" width="62" height="62" rx="3" fill="#122741" /><g transform="translate(31 31) scale(1.4166666666666667)"><path d="m12 1.608 12 20.784H0Z" fill="#67A7FF"/></g><text x="94" y="58" font-size="23" fill="#EDF5FF" >Portfolio</text><text x="278" y="57" font-size="18" fill="#67A7FF" text-anchor="end">↗</text></g></svg>

@@ -1,0 +1,535 @@
+{
+  "username": "taiiswibu",
+  "name": "Vỏ Văn Tài",
+  "shortName": "TAI",
+  "greeting": "Hi there, I'm Vỏ Văn Tài 👋",
+  "role": "Data Engineer · Data Analyst · Applied AI Engineer",
+  "summary": "Building reliable data pipelines, modern lakehouse architectures, actionable BI dashboards, and grounded AI/RAG applications.",
+  "location": "Cần Thơ, Việt Nam",
+  "photo": {
+    "path": "profile/assets/portrait.webp",
+    "crop": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "mask": [
+      [
+        0.2667,
+        0.2098
+      ],
+      [
+        0.275,
+        0.178
+      ],
+      [
+        0.2947,
+        0.1492
+      ],
+      [
+        0.3288,
+        0.1235
+      ],
+      [
+        0.3644,
+        0.1121
+      ],
+      [
+        0.3826,
+        0.0947
+      ],
+      [
+        0.4129,
+        0.0833
+      ],
+      [
+        0.4545,
+        0.0765
+      ],
+      [
+        0.4955,
+        0.0864
+      ],
+      [
+        0.5318,
+        0.1098
+      ],
+      [
+        0.5576,
+        0.1417
+      ],
+      [
+        0.578,
+        0.1773
+      ],
+      [
+        0.5879,
+        0.2121
+      ],
+      [
+        0.5871,
+        0.2462
+      ],
+      [
+        0.578,
+        0.2803
+      ],
+      [
+        0.5841,
+        0.3061
+      ],
+      [
+        0.5841,
+        0.3364
+      ],
+      [
+        0.5742,
+        0.3621
+      ],
+      [
+        0.5568,
+        0.3773
+      ],
+      [
+        0.5439,
+        0.4129
+      ],
+      [
+        0.5288,
+        0.4402
+      ],
+      [
+        0.5295,
+        0.4773
+      ],
+      [
+        0.5409,
+        0.5076
+      ],
+      [
+        0.5636,
+        0.5265
+      ],
+      [
+        0.6045,
+        0.5417
+      ],
+      [
+        0.6606,
+        0.5583
+      ],
+      [
+        0.7174,
+        0.5841
+      ],
+      [
+        0.7735,
+        0.6129
+      ],
+      [
+        0.8258,
+        0.6477
+      ],
+      [
+        0.8742,
+        0.7121
+      ],
+      [
+        0.9152,
+        0.7924
+      ],
+      [
+        0.9455,
+        0.8712
+      ],
+      [
+        0.972,
+        1
+      ],
+      [
+        0.0288,
+        1
+      ],
+      [
+        0.0394,
+        0.9129
+      ],
+      [
+        0.0561,
+        0.8333
+      ],
+      [
+        0.0886,
+        0.7576
+      ],
+      [
+        0.1189,
+        0.6902
+      ],
+      [
+        0.1598,
+        0.6424
+      ],
+      [
+        0.203,
+        0.6068
+      ],
+      [
+        0.2538,
+        0.5758
+      ],
+      [
+        0.3045,
+        0.5492
+      ],
+      [
+        0.3333,
+        0.5258
+      ],
+      [
+        0.3485,
+        0.497
+      ],
+      [
+        0.3568,
+        0.4485
+      ],
+      [
+        0.3462,
+        0.4129
+      ],
+      [
+        0.3341,
+        0.3871
+      ],
+      [
+        0.3129,
+        0.3795
+      ],
+      [
+        0.2955,
+        0.3606
+      ],
+      [
+        0.2886,
+        0.3341
+      ],
+      [
+        0.2955,
+        0.3121
+      ],
+      [
+        0.2795,
+        0.2886
+      ],
+      [
+        0.2689,
+        0.2553
+      ]
+    ]
+  },
+  "aboutHeading": "Core Capabilities",
+  "about": [
+    {
+      "label": "HEAD",
+      "message": "Building reliable data pipelines, modern lakehouse architectures, actionable BI dashboards, and grounded AI/RAG applications.",
+      "date": "Current focus"
+    },
+    {
+      "label": "Data Engineering",
+      "message": "Designing batch & streaming pipelines, Medallion Lakehouse architectures (Bronze–Silver–Gold), data modeling (Star Schema), and data quality orchestration.",
+      "date": "Core capability"
+    },
+    {
+      "label": "Data Analytics & BI",
+      "message": "Translating business questions into KPIs, semantic models, and programmatic Power BI dashboards (DAX, PBIR/TMDL).",
+      "date": "Core capability"
+    },
+    {
+      "label": "Applied AI & GenAI",
+      "message": "Developing Hybrid RAG systems, Multi-Agent workflows, OCR pipelines, and grounded LLM applications.",
+      "date": "Core capability"
+    }
+  ],
+  "stack": [
+    {
+      "domain": "Languages",
+      "tools": [
+        [
+          "Python",
+          "python"
+        ],
+        [
+          "SQL",
+          "postgresql"
+        ],
+        [
+          "JavaScript",
+          "javascript"
+        ],
+        [
+          "PHP",
+          "php"
+        ]
+      ]
+    },
+    {
+      "domain": "Data Engineering & Lakehouse",
+      "tools": [
+        [
+          "PySpark",
+          "apachespark"
+        ],
+        [
+          "Databricks",
+          "databricks"
+        ],
+        [
+          "Delta Lake",
+          "deltalake"
+        ],
+        [
+          "Airflow",
+          "apacheairflow"
+        ],
+        [
+          "Kafka",
+          "apachekafka"
+        ],
+        [
+          "dbt",
+          "dbt"
+        ],
+        [
+          "Trino",
+          "trino"
+        ],
+        [
+          "Iceberg",
+          "apache"
+        ],
+        [
+          "Snowflake",
+          "snowflake"
+        ]
+      ]
+    },
+    {
+      "domain": "AI, GenAI & ML",
+      "tools": [
+        [
+          "LangChain / LangGraph",
+          "langchain"
+        ],
+        [
+          "Gemini API",
+          "googlegemini"
+        ],
+        [
+          "Qdrant",
+          "qdrant"
+        ],
+        [
+          "PyTorch",
+          "pytorch"
+        ],
+        [
+          "scikit-learn",
+          "scikitlearn"
+        ],
+        [
+          "FastAPI",
+          "fastapi"
+        ]
+      ]
+    },
+    {
+      "domain": "Analytics & BI",
+      "tools": [
+        [
+          "Power BI (DAX / TMDL)",
+          "powerbi"
+        ],
+        [
+          "Pandas",
+          "pandas"
+        ],
+        [
+          "Plotly",
+          "plotly"
+        ],
+        [
+          "Streamlit",
+          "streamlit"
+        ]
+      ]
+    },
+    {
+      "domain": "Databases, Cloud & Infra",
+      "tools": [
+        [
+          "Azure",
+          "microsoftazure"
+        ],
+        [
+          "PostgreSQL",
+          "postgresql"
+        ],
+        [
+          "MySQL",
+          "mysql"
+        ],
+        [
+          "DuckDB",
+          "duckdb"
+        ],
+        [
+          "MinIO",
+          "minio"
+        ],
+        [
+          "Docker",
+          "docker"
+        ]
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Azure Retail Lakehouse",
+      "repo": "azure-retail-lakehouse-platform",
+      "url": "https://github.com/taiiswibu/azure-retail-lakehouse-platform",
+      "description": "End-to-end retail lakehouse integrating batch and streaming data on Azure Databricks.",
+      "language": "Python",
+      "tags": [
+        "Azure",
+        "Delta Lake",
+        "PySpark"
+      ]
+    },
+    {
+      "name": "Olist Intelligence",
+      "repo": "Olist_Intelligence",
+      "url": "https://github.com/taiiswibu/Olist_Intelligence",
+      "description": "Commerce analytics and an evidence-grounded sales assistant integrated with Odoo.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "RAG",
+        "Odoo"
+      ]
+    },
+    {
+      "name": "ViviSearch",
+      "repo": "ViviSearch-Semantic-Search-System",
+      "url": "https://github.com/taiiswibu/ViviSearch-Semantic-Search-System",
+      "description": "Vietnamese semantic video search using CLIP embeddings and vector retrieval.",
+      "language": "Jupyter Notebook",
+      "tags": [
+        "CLIP",
+        "Milvus",
+        "PyTorch"
+      ]
+    },
+    {
+      "name": "Admissions AI Dashboard",
+      "repo": "Admissions-AI-Dashboard",
+      "url": "https://github.com/taiiswibu/Admissions-AI-Dashboard",
+      "description": "End-to-end admissions analytics with interactive dashboards and a Gemini assistant.",
+      "language": "Jupyter Notebook",
+      "tags": [
+        "ETL",
+        "Streamlit",
+        "Gemini"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "url": "https://vovantai369.netlify.app/vi",
+      "icon": "vercel"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/vo-van-tai",
+      "icon": "linkedin"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/taiiswibu",
+      "icon": "github"
+    }
+  ],
+  "themes": {
+    "light": {
+      "card": "#F0F6FF",
+      "border": "#CDDDF4",
+      "text": "#10233D",
+      "secondary": "#486789",
+      "accent": "#175BD6",
+      "levels": [
+        "#DFE9F6",
+        "#BAD4FA",
+        "#7AAAF2",
+        "#3478E5",
+        "#144AA6"
+      ],
+      "portrait": [
+        "#17386A",
+        "#285497",
+        "#3E72C0",
+        "#6A96DA",
+        "#99B9EA",
+        "#C4D8F7",
+        "#E5F0FF"
+      ]
+    },
+    "dark": {
+      "card": "#07162A",
+      "border": "#203753",
+      "text": "#EDF5FF",
+      "secondary": "#91AAC9",
+      "accent": "#67A7FF",
+      "levels": [
+        "#122741",
+        "#193B69",
+        "#205CA8",
+        "#377FE6",
+        "#83BCFF"
+      ],
+      "portrait": [
+        "#18375E",
+        "#244E85",
+        "#3168AD",
+        "#508BCE",
+        "#7FADE7",
+        "#B3D0F6",
+        "#EBF4FF"
+      ]
+    }
+  },
+  "footer": {
+    "command": "git push origin main",
+    "success": "Everything up-to-date"
+  },
+  "activity": [
+    {
+      "message": "update: ViviSearch semantic video search",
+      "date": "2026-12-11"
+    },
+    {
+      "message": "update: Olist Intelligence analytics & AI assistant",
+      "date": "2026-11-24"
+    },
+    {
+      "message": "update: Azure Retail Lakehouse Platform",
+      "date": "2026-10-19"
+    },
+    {
+      "message": "update: Admissions AI Dashboard",
+      "date": "2026-03-11"
+    }
+  ]
+}

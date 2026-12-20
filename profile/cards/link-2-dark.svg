@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="96" viewBox="0 0 302 96" role="img" aria-labelledby="title"><title id="title">LinkedIn</title><style>@font-face{font-family:Jet;src:url(data:font/woff2;base64,d09GMgABAAAAAAP8ABAAAAAACBgAAAOgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbHhxaBmA/U1RBVF4AXBEICoQgg0ALGAABNgIkAywEIAWEPgcgDAcbiAZRlDDKfLKvDrIxRPqsD3G2xKSJdu0QQ31xffWiifwxVl31Pwye7/P6zr0vnerO+5BnlpAzFlfgiqg9hLWYi7W2uKZ3sbt71VKxypCKh44nppOeaHL3iy3TwsC9/IcFyP/CstQSrB84p25vP1ClHehtfMymbOyyA6VJ0q1Sf8K3YQ26mxyoq6URIAoAEIQIggBHg8zvkQVnpUmzNp3ZxgEIAEzgqrBYfT9pB0weyyEgnf3WeXYhgMCGdBk9btBotg/XOhkYxrgoQhnC0e6ynhldqd0BWo+XvkjSAFCI4AsKH6hVA1ylpW79/X8P5q9UzrOy7+VD0BJ9AvJsIAhhFEiyBhRZnTZs+GQBRtyA0RKLUOLSJgZBJQ4ABDCAiiPrQS8C2pwqfQG5DkABc7Ba8HbrtADEEEZxackH0dDSfYAQtWsEZ522z2577ErwLydIgFgALAApAA/YDC6CNEASAEAQFA0gEoWcP8pNjckI9LzolCgrNuRJNJ5jsSHrRDNg5bvIgod21X0qbFexjidepfn3uq76EFnwwFt5D+bfnyGmIuq5D1HtErvqZq69d68XNkTbbYAxR+uuuWq72e49drt6NTu2bPeoembBnYVuHbXy0SmudAddYv7FEf6tYou/NDktk55Y7vHBRvzBncJDcVAnagu7DefnK7P3Z54YcXpuDLvofpXRbrirR8hVarPVdGfKhEqRhv2lsoKxhq2SL0nN4bypnJCLr2nTy5aDbTeZHGJa6GaT3aA32834Dbr4bx3xnXvnfPo9sa2572/Y2Y0LuSPul7PeJZnGGc3sd9ijZSQ1zNS1/9VqmKymAlRant8RT4iQyRECPuwFqyVsAi5eLJ8YAugCtJKJmG0E0GpOkxOFw/rF1vkWNuYT4OmdAzvB7E9uff5VM6ik3c0b4KIACPxpg3afQP3PbcMKfsRqdzISbIAjdnGw+O4c4D0CWDYIc5KLgD+fQQHLSgZxIsBFPyuCkOWXoMRwg2Co44rgUBlKCJHBh3epQGEQiCKF4BDDDUIsUXj/VBy7gK+no6zLbaysraEqCdGAqRvzQIxZDJU1dI349XT18EUgMBNtZUMJiKGRhp4uEgkBCTHxdj2JsyLJNxhpeb8stJdXNxq/sNSqp29h+EXxU9WiyEIS64BIE08eFDLU04Sobh1kNjFW1zNcpGYdaRnrN3I1hIQwjckbmagQqOrpEF7QqvC7PrY1fOGCSABC7NkE76wBAAAA) format('woff2');font-weight:400;unicode-range:U+49,U+4c,U+64,U+65,U+69,U+6b,U+6e;}
+
+text{font-family:Jet,'JetBrains Mono',monospace;font-weight:400}
+.pop,.drop,.flip,.lit{transform-box:fill-box;transform-origin:center}
+.pop{animation:pop 12s var(--delay,0s) infinite both}
+.fade{animation:fade 12s var(--delay,0s) infinite both}
+.drop{animation:drop 12s var(--delay,0s) infinite both}
+.flip{animation:flip 12s var(--delay,0s) infinite both}
+.lit{animation:lightup 12s var(--delay,0s) infinite both}
+.branch{stroke-dasharray:600;animation:branch 12s infinite both}
+@keyframes pop{0%,3%{opacity:0;transform:scale(.28)} 11%,88%{opacity:1;transform:scale(1)} 96%,100%{opacity:0;transform:scale(.28)}}
+@keyframes fade{0%,4%{opacity:0}12%,89%{opacity:1}96%,100%{opacity:0}}
+@keyframes drop{0%,4%{opacity:0;transform:translateY(-28px)}12%,88%{opacity:1;transform:translateY(0)}96%,100%{opacity:0}}
+@keyframes flip{0%,4%{opacity:0;transform:scaleX(.05)}12%,88%{opacity:1;transform:scaleX(1)}96%,100%{opacity:0;transform:scaleX(.05)}}
+@keyframes lightup{0%,3%{opacity:0;transform:scale(.3)}12%{opacity:1;transform:scale(1);filter:brightness(1)}18%{filter:brightness(1.7)}26%,88%{opacity:1;transform:scale(1);filter:brightness(1)}96%,100%{opacity:0;transform:scale(.3)}}
+@keyframes branch{0%,4%{stroke-dashoffset:600;opacity:0}24%,88%{stroke-dashoffset:0;opacity:1}96%,100%{opacity:0;stroke-dashoffset:600}}
+@media(prefers-reduced-motion:reduce){.pop,.fade,.drop,.flip,.lit,.branch{animation:none!important;opacity:1!important;transform:none!important;filter:none!important;stroke-dashoffset:0!important}}
+</style><rect x="1" y="1" width="300" height="94" rx="16" fill="#07162A" stroke="#203753" stroke-width="2"/><g class="flip" style="--delay:0.1s"><rect x="17" y="17" width="62" height="62" rx="3" fill="#122741" /><g transform="translate(31 31) scale(1.4166666666666667)"><path d="M4 10V21 M4 4V6 M10 21V10 M10 15C10 8 20 9 20 15V21" stroke="#67A7FF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="94" y="58" font-size="23" fill="#EDF5FF" >LinkedIn</text><text x="278" y="57" font-size="18" fill="#67A7FF" text-anchor="end">↗</text></g></svg>
